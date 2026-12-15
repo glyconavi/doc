@@ -1,5 +1,5 @@
 ![GlycoNAVI Logo](https://glyconavi.org/img/GlycoNAVI.png)
-<img src="https://glyconavi.org/img/TCarp.png" width="150px">
+<img src="https://glyconavi.org/img/tcarp-logo.png" width="150px">
 
 
 # GlycoNAVI TCarp Documantation
